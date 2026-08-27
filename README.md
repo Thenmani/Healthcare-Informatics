@@ -14,6 +14,6 @@ This project explores a healthcare dataset through exploratory data analysis (ED
 - **Pandas** – data loading, cleaning, and manipulation
 - **NumPy** – numerical computation
 - **Scikit-Learn** – statistical/machine learning utilities
-- **Matplotlib / Seaborn** (typical companions for visualization in this kind of notebook)
+- **Matplotlib / Seaborn** - For visualization 
 - **Jupyter Notebook** – interactive analysis environment
 
